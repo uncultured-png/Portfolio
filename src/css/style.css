@@ -1,0 +1,106 @@
+:root {
+    --red: #8A2D2D;
+    --red-dark: #622020;
+    --ink: #313131;
+    --font: "neue-haas-grotesk-display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --medium: 600; 
+    --roman: 500;  
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { background: #fff; overflow-x: hidden; }
+
+.stage {
+    position: relative;
+    width: 100vw;
+    height: calc(100vw * 2714 / 1920);
+    overflow: hidden;
+}
+
+.canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1920px;
+    height: 2714px;
+    transform-origin: 0 0;
+    font-family: var(--font);
+    font-weight: var(--medium);
+    line-height: normal;
+    color: var(--red);
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.08em; }
+
+.bg-gradient {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 1420px;
+    background: linear-gradient(180deg, #FFFC91 0%, #FFFED7 100%);
+}
+
+.bg-dark {
+    position: absolute;
+    inset: 0;
+    background: var(--ink);
+    clip-path: polygon(155px 834px, 1920px 1343px, 1920px 2714px, 652px 2714px, 0 2516px, 0 1371px);
+}
+
+.t {
+    position: absolute;
+    white-space: nowrap;
+    transform: translate(-50%, -50%) rotate(var(--r, 0deg));
+}
+
+.copyright { left: 120px;  top: 71px;  font-size: 146.838px; letter-spacing: -0.05em; --r: 35.349deg; }
+.nav       { left: 978px;  top: 107px; font-size: 109.23px;  letter-spacing: -0.05em; --r: 2.258deg; }
+.nav a + a { margin-left: 0.3em; }
+
+.year      { left: 112px;  top: 218px; font-size: 57.466px;  letter-spacing: -0.05em; --r: -71.43deg; }
+.insta     { left: 62px;   top: 461px; font-size: 47.018px;  letter-spacing: -0.05em; --r: -81.769deg; }
+.handle    { left: 56px;   top: 781px; font-size: 45px;      letter-spacing: -0.05em; --r: -95.991deg; }
+
+.index     { left: 1832px; top: 208px; font-size: 89.634px;  letter-spacing: -0.05em; --r: 80.009deg; }
+.contact   { left: 1821px; top: 646px; font-size: 58.915px;  letter-spacing: -0.05em; --r: 93.629deg; }
+
+.bio {
+    left: 442px;
+    top: 736px;
+    color: var(--red-dark);
+    font-size: 37.606px;
+    font-weight: var(--roman);
+    line-height: 0.978;
+    letter-spacing: -0.03em;
+    --r: 3.708deg;
+}
+
+.say-hi {
+    position: absolute;
+    left: 22px;
+    top: 935px;
+    white-space: nowrap;
+    font-size: 87.729px;
+    letter-spacing: -0.04em;
+}
+
+.portrait {
+    left: 1617px;
+    top: 378px;
+    width: 180px;
+    height: 251px;
+    object-fit: cover;
+    --r: 4.3deg;
+}
+
+.project {
+    position: absolute;
+    left: 375px;
+    top: 1503px;
+    width: 1170px;
+    height: 789px;
+    display: block;
+    background: var(--ink);
+}
+.project img { width: 100%; height: 100%; object-fit: cover; display: block; }
